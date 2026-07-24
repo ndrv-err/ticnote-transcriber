@@ -1,0 +1,11 @@
+# Secrets
+*.key
+
+# Python
+__pycache__/
+*.pyc
+
+# Audio and working transcription data
+*.mp3
+transcriptions/
+src/
