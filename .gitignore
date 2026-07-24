@@ -7,5 +7,6 @@ __pycache__/
 
 # Audio and working transcription data
 *.mp3
-transcriptions/
+transcriptions/*
+!transcriptions/.gitkeep
 src/
